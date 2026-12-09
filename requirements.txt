@@ -1,0 +1,18 @@
+# OnionGrade AI - ML Pipeline
+# Install: pip install -r requirements.txt
+# For CPU-only PyTorch, optionally add: --extra-index-url https://download.pytorch.org/whl/cpu
+
+ultralytics==8.3.0
+roboflow==1.4.2
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+torch>=2.0.0
+torchvision>=0.15.0
+matplotlib>=3.8.0
+pandas>=2.0.0
+pillow>=10.0.0
+PyYAML>=6.0
+requests>=2.31.0
+scipy>=1.11.0
+seaborn>=0.13.0
+tqdm>=4.66.0

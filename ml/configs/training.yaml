@@ -1,0 +1,36 @@
+# OnionGrade AI - Training Configuration
+# Optimized for local CPU training
+
+# Model
+model: yolov8s.pt    # small model for CPU; use yolov8m.pt for GPU
+epochs: 50
+imgsz: 640
+batch: 8
+
+# Early stopping
+patience: 10
+
+# Augmentation (critical for balanced training)
+augment: true
+mosaic: 1.0         # combines 4 images -> forces multi-object learning
+mixup: 0.15         # blends images to reduce class confusion
+copy_paste: 0.3     # copies objects between images
+degrees: 15         # rotation (onions have no fixed orientation)
+hsv_h: 0.02         # hue jitter
+hsv_s: 0.5          # saturation jitter
+hsv_v: 0.4          # brightness jitter (critical for real lighting)
+flipud: 0.5         # vertical flip
+fliplr: 0.5         # horizontal flip
+scale: 0.5          # scale jitter
+
+# Output
+project: runs
+name: onion_grading
+save_period: 10
+exist_ok: false
+
+# Device (auto-detect)
+device: null  # null = auto (GPU if available, else CPU)
+
+# Random seed for reproducibility
+seed: 42
